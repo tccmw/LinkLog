@@ -1,0 +1,12 @@
+{
+  "name": "linklog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension MVP for URL-based page summaries, highlights, and memos.",
+  "scripts": {
+    "check": "node scripts/check-extension.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
